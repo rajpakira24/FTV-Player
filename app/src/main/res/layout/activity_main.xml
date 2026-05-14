@@ -38,6 +38,20 @@
             app:layout_anchorGravity="bottom"
             app:layout_behavior="@string/appbar_scrolling_view_behavior" />
 
+        <com.google.android.material.floatingactionbutton.ExtendedFloatingActionButton
+            android:id="@+id/aiFab"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="bottom|end"
+            android:layout_marginEnd="18dp"
+            android:layout_marginBottom="92dp"
+            android:text="AI"
+            android:textColor="@color/white"
+            android:textStyle="bold"
+            app:backgroundTint="?attr/themeColor"
+            app:icon="@drawable/baseline_auto_awesome_24"
+            app:iconTint="@color/white" />
+
         <com.google.android.material.bottomnavigation.BottomNavigationView
             android:id="@+id/bottomNav"
             android:layout_width="match_parent"

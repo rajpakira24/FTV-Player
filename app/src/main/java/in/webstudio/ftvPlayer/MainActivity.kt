@@ -109,6 +109,10 @@ class MainActivity : AppCompatActivity() {
             return@setOnItemSelectedListener true
         }
 
+        binding.aiFab.setOnClickListener {
+            startActivity(Intent(this, AiAssistantActivity::class.java))
+        }
+
         binding.navView.setNavigationItemSelectedListener {
             when (it.itemId) {
                 R.id.themesNav -> {

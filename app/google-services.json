@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "798998256672",
+    "project_id": "ftv-player-analytics",
+    "storage_bucket": "ftv-player-analytics.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:798998256672:android:5237eccd389cf2d0ee7045",
+        "android_client_info": {
+          "package_name": "in.webstudio.ftvPlayer"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAfRqWaE4e4OBUs_EA7tAFy20P9VICJRGw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

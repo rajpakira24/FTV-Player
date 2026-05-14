@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/theme_liquid_glass_bg"
+    android:orientation="vertical"
+    android:paddingHorizontal="18dp"
+    android:paddingTop="16dp"
+    android:paddingBottom="18dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Accent color"
+        android:textColor="#2A2630"
+        android:textSize="14sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="3dp"
+        android:layout_marginBottom="14dp"
+        android:text="Choose the player and app highlight color"
+        android:textColor="#746C7A"
+        android:textSize="12sp" />
+
+    <GridLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:alignmentMode="alignBounds"
+        android:columnCount="3"
+        android:rowCount="2"
+        android:useDefaultMargins="false">
+
+        <com.google.android.material.imageview.ShapeableImageView
+            android:id="@+id/themePink"
+            android:layout_width="58dp"
+            android:layout_height="58dp"
+            android:layout_columnWeight="1"
+            android:layout_gravity="center"
+            android:background="@drawable/theme_swatch_unselected_bg"
+            android:contentDescription="Pink theme"
+            android:padding="9dp"
+            android:scaleType="centerInside"
+            android:src="@drawable/circle_icon"
+            android:tint="@color/cool_pink" />
+
+        <com.google.android.material.imageview.ShapeableImageView
+            android:id="@+id/themeBlue"
+            android:layout_width="58dp"
+            android:layout_height="58dp"
+            android:layout_columnWeight="1"
+            android:layout_gravity="center"
+            android:background="@drawable/theme_swatch_unselected_bg"
+            android:contentDescription="Blue theme"
+            android:padding="9dp"
+            android:scaleType="centerInside"
+            android:src="@drawable/circle_icon"
+            android:tint="@color/cool_blue" />
+
+        <com.google.android.material.imageview.ShapeableImageView
+            android:id="@+id/themePurple"
+            android:layout_width="58dp"
+            android:layout_height="58dp"
+            android:layout_columnWeight="1"
+            android:layout_gravity="center"
+            android:background="@drawable/theme_swatch_unselected_bg"
+            android:contentDescription="Purple theme"
+            android:padding="9dp"
+            android:scaleType="centerInside"
+            android:src="@drawable/circle_icon"
+            android:tint="@color/purple_700" />
+
+        <com.google.android.material.imageview.ShapeableImageView
+            android:id="@+id/themeGreen"
+            android:layout_width="58dp"
+            android:layout_height="58dp"
+            android:layout_columnWeight="1"
+            android:layout_gravity="center"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/theme_swatch_unselected_bg"
+            android:contentDescription="Green theme"
+            android:padding="9dp"
+            android:scaleType="centerInside"
+            android:src="@drawable/circle_icon"
+            android:tint="@color/cool_green" />
+
+        <com.google.android.material.imageview.ShapeableImageView
+            android:id="@+id/themeRed"
+            android:layout_width="58dp"
+            android:layout_height="58dp"
+            android:layout_columnWeight="1"
+            android:layout_gravity="center"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/theme_swatch_unselected_bg"
+            android:contentDescription="Red theme"
+            android:padding="9dp"
+            android:scaleType="centerInside"
+            android:src="@drawable/circle_icon"
+            android:tint="@android:color/holo_red_dark" />
+
+        <com.google.android.material.imageview.ShapeableImageView
+            android:id="@+id/themeBlack"
+            android:layout_width="58dp"
+            android:layout_height="58dp"
+            android:layout_columnWeight="1"
+            android:layout_gravity="center"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/theme_swatch_unselected_bg"
+            android:contentDescription="Black theme"
+            android:padding="9dp"
+            android:scaleType="centerInside"
+            android:src="@drawable/circle_icon"
+            android:tint="@color/black" />
+    </GridLayout>
+
+</LinearLayout>
